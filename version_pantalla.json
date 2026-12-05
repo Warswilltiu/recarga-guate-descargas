@@ -1,0 +1,13 @@
+{
+ "versionCode": 59,
+ "versionName": "1.13",
+ "notas": [
+  "Los temas B (árbol), E (esferas) y R (renos) ahora se dibujan dentro de la app como la Principal: fluidos y con buena resolución",
+  "Cambio suave entre un tema y otro, sin pantallazo negro",
+  "La vista previa del menú Temas se ve igual que en la pantalla",
+  "Tablets sin cambio"
+ ],
+ "ino": false,
+ "apk": "PantallaSecundaria.apk",
+ "fecha": "04/12/2026 20:20"
+}
