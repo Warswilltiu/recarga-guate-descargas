@@ -1,0 +1,15 @@
+{
+ "versionCode": 60,
+ "versionName": "1.14",
+ "notas": [
+  "El fondo de la app ya no frena la segunda recarga: se mandan todas y solo si PayPal no tiene saldo lo que falta queda en Pendientes",
+  "Sin saldo desde la primera: todas quedan solas en Pendientes (ya pagó)",
+  "Esc en Historial, Corte de caja, Mis precios o Ajustes regresa a la venta",
+  "Al copiar un ID sale una barra verde \"ID copiado\" arriba",
+  "Mis precios y Ajustes con el estilo nuevo; Mis precios ya no sale empujado hacia abajo",
+  "Ajustes: interruptores de selección múltiple al abrir y aviso de recarga repetida"
+ ],
+ "ino": false,
+ "apk": "PantallaSecundaria.apk",
+ "fecha": "30/12/2026 19:50"
+}
